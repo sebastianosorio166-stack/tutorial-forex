@@ -1,0 +1,70 @@
+body{
+    font-family: 'Segoe UI';
+    margin:0;
+    background:#a0adc9;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg, #0d6efd, #003f88);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header .btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 15px;
+    background:white;
+    color:#0d6efd;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+/* NAV */
+nav{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* SECCIONES */
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+section img{
+    
+    width: 100%;
+    max-width: 1000px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+/* BOTON TOP */
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#022355;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    background:#0d6efd;
+    color:white;
+    padding:15px;
+}

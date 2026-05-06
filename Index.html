@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Estrategia XAGUSD - Plantilla Operativa</title>
+<link rel="stylesheet" href="styles.css">
+
+<!-- ICONOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Estrategia Operativa XAGUSD</h1>
+<p>Modelo basado en estructura, liquidez y gestión de riesgo</p>
+
+</header>
+
+<nav id="contenido">
+<h2>Contenido</h2>
+<ol>
+<li><a href="#macro">Análisis Macro</a></li>
+<li><a href="#zonas">Zonas Clave</a></li>
+<li><a href="#estructura">Confirmación</a></li>
+<li><a href="#entrada">Entrada M5</a></li>
+<li><a href="#riesgo">Gestión de riesgo</a></li>
+</ol>
+</nav>
+
+<main>
+
+<section id="macro">
+<h2><i class="fa-solid fa-chart-line"></i> Análisis Macro</h2>
+
+<p>
+Se analiza la estructura del mercado en temporalidades H4 para identificar la dirección principal,
+zonas de interés institucional y contexto general del precio antes de buscar entradas.
+</p>
+<p>
+En este ejemplo observamos una tendencia bajista llegando a zonas de liquidez como se trazan con las lineas amarillas, lo que sugiere oportunidades de compras.
+</p>
+
+<img src="img/h4.png" alt="H4">
+
+
+<p>
+Se continua analizando la estructura del mercado en temporalidades H1 para el posible cambio de tendencia, identificamos nuestras zonas de reversion y
+ de interés institucional.
+</p>
+
+<img src="img/h1.png" alt="H1">
+</section>
+
+<section id="zonas">
+<h2><i class="fa-solid fa-layer-group"></i> Zonas Clave</h2>
+
+<p>
+Se identifican en las zonas de liquidez una acumulacion en temporalidad M15, en el cual  esperamos una ruptura y su posterior retesteo,
+ esto nos permite anticipar movimientos del mercado.
+</p>
+<img src="img/zonas.png">
+</section>
+
+<section id="estructura">
+<h2><i class="fa-solid fa-diagram-project"></i> Confirmación</h2>
+
+<p>
+En  temporalidad de 15 minutos, Confirmamos que  hubo rompimiento de la zona de acumulacion y el retesteo de la zona,
+validando así la intención del mercado antes de ejecutar una operación.
+</p>
+<img src="img/estructura.png">
+</section>
+
+<section id="entrada">
+<h2><i class="fa-solid fa-bullseye"></i> Entrada en M5</h2>
+
+<p>
+Las entradas se ejecutan en M5 buscando precisión, alineación con el análisis macro
+y confluencia con medias móviles exponenciales (EMAs), optimizando el timing de entrada.
+</p>
+<p>
+En nuestro caso confirmamos que luego de  testear la zona el precio comienza a subir, por lo que se ejecuta la entrada de compra, 
+en confluencia con las medias moviles cruzando al alza, buscando un ratio mínimo de 1:2 o 1:3 para asegurar una gestión de riesgo adecuada.
+</p>
+<img src="img/entrada.png">
+
+</section>
+
+<section id="riesgo">
+<h2><i class="fa-solid fa-shield-halved"></i> Gestión de Riesgo</h2>
+
+<p>
+Se aplica un riesgo controlado entre 2% y 3%, con un ratio mínimo 1:2 o 1:3 priorizando la preservación del capital,
+En nuestro volvemos a la temporalidad de H1  observando que el precio alcanzo nuestras zonas marcadas,  dejandonos  3 escenarios de toma de ganancias amplias,
+comparandolo con nuestra posible perdida 
+
+</p>
+<img src="img/entrada2.png">
+</section>
+
+</main>
+
+<!-- BOTON VOLVER ARRIBA -->
+<button id="topBtn" onclick="volverArriba()">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<footer>
+<p>Plantilla operativa XAGUSD - Evidencia SENA</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
